@@ -1,0 +1,41 @@
+{
+  "name": "agentvault-lite-console",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Guardrailed on-chain spending vault for a single autonomous AI agent, on BOT Chain.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "bot-chain",
+    "ai-agent",
+    "treasury",
+    "spending-policy",
+    "guardrails",
+    "solidity"
+  ],
+  "vault": {
+    "project": "AgentVault Lite",
+    "contract": "AgentVaultLite",
+    "initialMaxSpendEth": "0.01",
+    "network": "bohr-testnet"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "contract:compile": "hardhat compile",
+    "contract:deploy": "hardhat run scripts/deploy.cjs --network botTestnet"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@vitejs/plugin-react": "^4.3.4",
+    "dotenv": "^16.4.7",
+    "hardhat": "^2.22.19",
+    "vite": "^6.0.7"
+  }
+}

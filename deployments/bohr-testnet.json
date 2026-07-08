@@ -1,0 +1,12 @@
+{
+  "project": "AgentVault Lite",
+  "contract": "AgentVaultLite",
+  "network": "Bohr / BOT Chain Testnet",
+  "chainId": 968,
+  "deployer": "0x3e7eC9942Ec63a1dddb0141D278cE0832DB68AaA",
+  "address": "0xBfB848344bAD60F7EDEEDcbBa287b44aAa149f9c",
+  "transactionHash": "0x13c48d68bb6b45232746c9473b8cc2e7ea86bde76f70b7719a40311701e6f49c",
+  "explorerAddress": "https://scan.bohr.life/address/0xBfB848344bAD60F7EDEEDcbBa287b44aAa149f9c",
+  "explorerTransaction": "https://scan.bohr.life/tx/0x13c48d68bb6b45232746c9473b8cc2e7ea86bde76f70b7719a40311701e6f49c",
+  "deployedAt": "2026-07-07T21:21:20.972Z"
+}
